@@ -1,2 +1,10 @@
-# Valentine-Ask
-A fun Valentine's proposal website built with HTML, CSS, JS.
+# Valentine Ask 💖
+A fun Valentine's proposal website built using HTML, CSS and JavaScript.
+
+## Technologies
+- HTML
+- CSS
+- JavaScript
+
+## Live Demo
+[Coming Soon]
